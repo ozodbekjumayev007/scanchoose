@@ -1,0 +1,2 @@
+# scanchoose
+automaticrestaurant
